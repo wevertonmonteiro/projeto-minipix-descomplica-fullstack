@@ -7,9 +7,10 @@ on:
 
     paths:
       - 'src/**'
-      - 'tests/**'
-      - 'package.json'
-      - 'tsconfig.json'
+      - 'pom.xml'
+      - 'mvnw'
+      - 'mvnw.cmd'
+      - '.mvn/**'
       - '.github/workflows/**'
 
 jobs:
@@ -17,33 +18,40 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout do código
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
-      - name: Instalar Node
-        uses: actions/setup-node@v5
+      - name: Instalar Java
+        uses: actions/setup-java@v5
         with:
-          node-version: 22
+          distribuition: 'temurin'
+          java-version: '21'
+          cache: maven
+
+      - name: Dar permissão para o script do Maven
+        run: chmod +x mvnw
 
       - name: Instalar dependências
-        run: npm install
+        run: ./mvnw dependency:resolve
 
       - name: Rodar os testes
-        run: npm test
+        run: ./mvnw test
 
   build:
     runs-on: ubuntu-latest
     needs: test
     steps:
       - name: Checkout do código
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
-      - name: Instalar Node
-        uses: actions/setup-node@v5
+      - name: Instalar Java
+        uses: actions/setup-java@v5
         with:
-          node-version: 22
+          distribuition: 'temurin'
+          java-version: '21'
+          cache: maven
 
-      - name: Instalar dependências
-        run: npm install
+      - name: Dar permissão para o script do Maven
+        run: chmod +x mvnw
 
       - name: Build do projeto
-        run: npm run build
+        run: ./mvnw package -DskipTests
