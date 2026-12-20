@@ -23,7 +23,7 @@ jobs:
       - name: Instalar Java
         uses: actions/setup-java@v5
         with:
-          distribuition: 'temurin'
+          distribution: 'temurin'
           java-version: '21'
           cache: maven
 
@@ -46,7 +46,7 @@ jobs:
       - name: Instalar Java
         uses: actions/setup-java@v5
         with:
-          distribuition: 'temurin'
+          distribution: 'temurin'
           java-version: '21'
           cache: maven
 
