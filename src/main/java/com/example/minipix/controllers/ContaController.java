@@ -14,7 +14,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/contas")
-public class ContraController {
+public class ContaController {
 
     @Autowired
     private ContaService contaService;
