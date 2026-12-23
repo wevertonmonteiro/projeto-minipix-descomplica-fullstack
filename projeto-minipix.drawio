@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="t-X-H1H2G28yeDaaKOoA">
-    <mxGraphModel dx="2204" dy="1072" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2096" dy="838" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -46,8 +46,13 @@
         <mxCell id="Q4qgcsqnnRIx2j9Z7ubh-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=light-dark(#1B1F24, #cfd3d7);fontStyle=1" value="Modelo de Entidade Relacionamento - Banco de Dados" vertex="1">
           <mxGeometry height="40" width="510" x="-30" y="640" as="geometry" />
         </mxCell>
-        <mxCell id="Q4qgcsqnnRIx2j9Z7ubh-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=16;fontColor=light-dark(#1B1F24, #cfd3d7);" value="- CONTAS;&amp;nbsp;&lt;div&gt;- CHAVES-PIX;&lt;br&gt;&lt;/div&gt;&lt;div&gt;- FAVORECIDOS;&lt;/div&gt;&lt;div&gt;- TRANSFERENCIAS_PIX;&lt;/div&gt;&lt;div&gt;- COMPROVANTES;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="140" width="440" y="690" as="geometry" />
+        <mxCell id="xu0otQRWxeP1eGwpUqfh-1" edge="1" parent="1" source="Q4qgcsqnnRIx2j9Z7ubh-21" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Q4qgcsqnnRIx2j9Z7ubh-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=16;fontColor=light-dark(#1B1F24, #cfd3d7);" value="- CONTAS;&amp;nbsp;&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;id&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;nome_titular&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;cpf&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;...&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp; - CHAVES-PIX;&lt;br&gt;&lt;/div&gt;&lt;blockquote style=&quot;margin: 0 0 0 40px; border: none; padding: 0px;&quot;&gt;&lt;div&gt;id&lt;/div&gt;&lt;div&gt;tipo&lt;/div&gt;&lt;div&gt;valor_chave&lt;/div&gt;&lt;div&gt;...&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/blockquote&gt;&lt;div&gt;- FAVORECIDOS;&lt;/div&gt;&lt;blockquote style=&quot;margin: 0 0 0 40px; border: none; padding: 0px;&quot;&gt;&lt;div&gt;id&lt;/div&gt;&lt;div&gt;nome&lt;/div&gt;&lt;div&gt;chave_pix&lt;/div&gt;&lt;div&gt;...&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/blockquote&gt;&lt;div&gt;- TRANSFERENCIAS_PIX;&lt;/div&gt;&lt;blockquote style=&quot;margin: 0 0 0 40px; border: none; padding: 0px;&quot;&gt;&lt;div&gt;id&lt;/div&gt;&lt;div&gt;conta_origem_id&lt;/div&gt;&lt;div&gt;favorecido_id&lt;/div&gt;&lt;div&gt;....&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/blockquote&gt;&lt;div&gt;- COMPROVANTES;&lt;/div&gt;&lt;blockquote style=&quot;margin: 0 0 0 40px; border: none; padding: 0px;&quot;&gt;&lt;div&gt;id&lt;/div&gt;&lt;div&gt;transferencia_id&lt;/div&gt;&lt;/blockquote&gt;" vertex="1">
+          <mxGeometry height="530" width="440" y="690" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
