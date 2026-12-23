@@ -1,9 +1,54 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="t-X-H1H2G28yeDaaKOoA">
-    <mxGraphModel dx="574" dy="678" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2204" dy="1072" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="Q4qgcsqnnRIx2j9Z7ubh-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=20;fontColor=light-dark(#1B1F24, #cfd3d7);" value="&lt;b&gt;MINIPIX - API DE CONTAS BANCARIAS&lt;/b&gt;" vertex="1">
+          <mxGeometry height="90" width="470" x="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="Q4qgcsqnnRIx2j9Z7ubh-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=light-dark(#1B1F24, #cfd3d7);fontStyle=1" value="REGRAS DE NEGÓCIO" vertex="1">
+          <mxGeometry height="40" width="250" x="-30" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Q4qgcsqnnRIx2j9Z7ubh-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=16;fontColor=light-dark(#1B1F24, #cfd3d7);" value="- Todas as contas possuem saldo e limite diário;&amp;nbsp;&lt;div&gt;- Nome do Titular e CPF são obrigatorios;&lt;/div&gt;&lt;div&gt;- Somente usuarios AUTENTICADOS podem acessar a API;&lt;/div&gt;&lt;div&gt;- Saldo e limite diario devem ser valores positivos&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="440" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Q4qgcsqnnRIx2j9Z7ubh-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=light-dark(#1B1F24, #cfd3d7);fontStyle=1" value="Fluxo da Aplicação" vertex="1">
+          <mxGeometry height="40" width="250" x="470" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Q4qgcsqnnRIx2j9Z7ubh-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=16;fontColor=light-dark(#1B1F24, #cfd3d7);" value="&lt;div&gt;1. Usuário daz login com &lt;b&gt;Auth0&lt;/b&gt;;&lt;/div&gt;&lt;div&gt;2. Auth0 retorna um &lt;b&gt;JWT&lt;/b&gt;;&lt;/div&gt;&lt;div&gt;3. Cliente envia requisições com &lt;b&gt;token&lt;/b&gt; no &lt;b&gt;header&lt;/b&gt;;&lt;/div&gt;&lt;div&gt;4. &lt;b&gt;API&lt;/b&gt; valida o token;&lt;/div&gt;&lt;div&gt;5. &lt;b&gt;Controller&lt;/b&gt; processa e chama o &lt;b&gt;Service&lt;/b&gt;;&lt;/div&gt;&lt;div&gt;6. &lt;b&gt;Service&lt;/b&gt; aplica as regras e chama &lt;b&gt;Repository&lt;/b&gt;;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="440" x="520" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Q4qgcsqnnRIx2j9Z7ubh-8" edge="1" parent="1" source="Q4qgcsqnnRIx2j9Z7ubh-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="Q4qgcsqnnRIx2j9Z7ubh-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Q4qgcsqnnRIx2j9Z7ubh-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;arcSize=18;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="CONTROLLER" vertex="1">
+          <mxGeometry height="60" width="120" x="290" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="Q4qgcsqnnRIx2j9Z7ubh-10" edge="1" parent="1" source="Q4qgcsqnnRIx2j9Z7ubh-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="Q4qgcsqnnRIx2j9Z7ubh-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Q4qgcsqnnRIx2j9Z7ubh-19" edge="1" parent="1" source="Q4qgcsqnnRIx2j9Z7ubh-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="Q4qgcsqnnRIx2j9Z7ubh-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Q4qgcsqnnRIx2j9Z7ubh-7" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="SERVICE" vertex="1">
+          <mxGeometry height="60" width="120" x="530" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="Q4qgcsqnnRIx2j9Z7ubh-12" edge="1" parent="1" source="Q4qgcsqnnRIx2j9Z7ubh-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="Q4qgcsqnnRIx2j9Z7ubh-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Q4qgcsqnnRIx2j9Z7ubh-18" edge="1" parent="1" source="Q4qgcsqnnRIx2j9Z7ubh-9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#8A94A6, #676f7f);strokeWidth=1.25;fontSize=11;fontColor=light-dark(#5A626E, #949ba5);defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="Q4qgcsqnnRIx2j9Z7ubh-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Q4qgcsqnnRIx2j9Z7ubh-9" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=light-dark(#9DB8F2, #3b5284);strokeWidth=1;fontSize=13;fontColor=light-dark(#1B1F24, #cfd3d7);fillColor=light-dark(#EEF4FF, #171c25);" value="REPOSITORY" vertex="1">
+          <mxGeometry height="60" width="120" x="770" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="Q4qgcsqnnRIx2j9Z7ubh-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=light-dark(#1B1F24, #cfd3d7);fontStyle=1" value="Modelo de Entidade Relacionamento - Banco de Dados" vertex="1">
+          <mxGeometry height="40" width="510" x="-30" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="Q4qgcsqnnRIx2j9Z7ubh-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=16;fontColor=light-dark(#1B1F24, #cfd3d7);" value="- CONTAS;&amp;nbsp;&lt;div&gt;- CHAVES-PIX;&lt;br&gt;&lt;/div&gt;&lt;div&gt;- FAVORECIDOS;&lt;/div&gt;&lt;div&gt;- TRANSFERENCIAS_PIX;&lt;/div&gt;&lt;div&gt;- COMPROVANTES;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="440" y="690" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
