@@ -1,6 +1,8 @@
-package com.minipix.models;
+package com.example.minipix.models;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
+import com.example.minipix.models.Conta;
+import com.example.minipix.models.Favorecido;
 import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

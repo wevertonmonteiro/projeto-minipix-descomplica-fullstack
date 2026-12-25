@@ -18,13 +18,27 @@ public class ContaService {
     public Conta getContaSample() {
         Conta conta = new Conta();
 
-        conta.setID(1L);
+        conta.setId(1L);
+        conta.setNomeTitular("Nome Sample");
+        conta.setCpf("123.456.789-10");
+        conta.setBanco("002");
+        conta.setAgencia("1234");
+        conta.setNumeroConta("1010-11");
+        conta.setSaldo(BigDecimal.valueOf(2500));
+        conta.setLimiteDiario(BigDecimal.valueOf(1500));
+        conta.setDataCadastro(LocalDate.now());
 
+        return conta;
     }
 
     public Conta criarConta(Conta conta) {
+
+        conta.setDataCadastro(LocalDate.now());
+
+        return contaRepository.save(conta);
     }
 
     public List<Conta> listarContas() {
+        return contaRepository.findAll();
     }
 }
