@@ -33,7 +33,7 @@ jobs:
           --health-retries 5
 
     env:
-      SPRING_DATASOURCE_URL: jbdc:postgresql://localhost:5432/minipix
+      SPRING_DATASOURCE_URL: jdbc:postgresql://localhost:5432/minipix
       SPRING_DATASOURCE_USERNAME: postgres
       SPRING_DATASOURCE_PASSWORD: postgres
 
