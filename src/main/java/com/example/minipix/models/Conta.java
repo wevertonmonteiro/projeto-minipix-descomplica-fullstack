@@ -1,8 +1,8 @@
 package com.example.minipix.models;
 
-import jakarta.persistence.Colum;
+import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
-import jarkarta.persistence.GeneratedValue;
+import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
@@ -26,21 +26,49 @@ public class Conta {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Colum(name = "nome_titular")
+    @Column(name = "nome_titular")
     private String nomeTitular;
 
     private String cpf;
     private String banco;
     private String agencia;
 
-    @Colum(name = "numero_conta")
+    @Column(name = "numero_conta")
     private String numeroConta;
 
     private BigDecimal saldo;
 
-    @Colum(name = "limite_diario")
+    @Column(name = "limite_diario")
     private BigDecimal limiteDiario;
 
-    @Colum(name = "data_cadastro")
+    @Column(name = "data_cadastro")
     private LocalDate dataCadastro;
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+
+        this.id = id;
+    }
+
+    public String getNomeTitular() {
+
+        return nomeTitular;
+    }
+
+    public void setNomeTitular(String nomeTitular) {
+
+        this.nomeTitular = nomeTitular;
+    }
+
+    public String getCpf() {
+
+        return cpf;
+    }
+
+    public void setCpf(String cpf) {
+        this.cpf = cpf;
+    }
 }

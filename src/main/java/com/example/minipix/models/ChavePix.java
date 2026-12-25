@@ -1,5 +1,6 @@
 package com.minipix.models;
 
+import com.example.minipix.models.Conta;
 import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

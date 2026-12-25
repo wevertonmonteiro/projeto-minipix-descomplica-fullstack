@@ -1,5 +1,6 @@
-package com.minipix.models;
+package com.example.minipix.models;
 
+import com.example.minipix.models.TransferenciaPix;
 import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
