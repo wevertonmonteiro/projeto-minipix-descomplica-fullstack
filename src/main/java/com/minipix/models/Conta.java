@@ -66,7 +66,7 @@ public class Conta {
 
     @JsonIgnore
     @Schema(description = "Lista de chaves Pix da conta")
-    @OneToMany(mappedBy = "conta")
+    @OneToMany(mappedBy = "contaOrigem")
     private List<TransferenciaPix> transferenciasEnviadas;
 
     @JsonIgnore
