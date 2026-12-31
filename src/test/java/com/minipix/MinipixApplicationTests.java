@@ -1,4 +1,4 @@
-package com.example.minipix;
+package com.minipix;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
